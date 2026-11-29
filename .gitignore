@@ -1,0 +1,15 @@
+# Build
+obj/
+obj-debug/
+bin/
+*.o
+*.d
+carcassonne
+asan_report.*
+
+# OS / éditeurs
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
